@@ -68,17 +68,3 @@ class Lahav:
 | [**hayday_bot**](https://github.com/LahavPelts/hayday_bot) | Bot that plays a mobile game by "seeing" the screen and tapping like a person | Python, OpenCV, ADB |
 | [**facetraking**](https://github.com/LahavPelts/facetraking) | Real-time face, hand and expression tracking from a webcam | Python, MediaPipe, OpenCV |
 | [**PyShell**](https://github.com/LahavPelts/PyShell) | A Windows command shell written from scratch, with pipes and redirection | Python |
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LahavPelts&theme=radical" width="100%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LahavPelts&theme=radical" width="49%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LahavPelts&theme=radical&utcOffset=2" width="49%" />
-</p>
