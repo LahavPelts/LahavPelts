@@ -5,18 +5,19 @@
 ```python
 class Lahav:
     name     = "Lahav Pelts"
-    role     = "Developer & tinkerer"
+    role     = "Head of Software @ FRC #2230 General Angels"
+    school   = "12th grade, CS + physics majors"
 
     building = [
-        "Face tracking with computer vision",
-        "PacketChess - chess over the network",
-        "Game automation bots",
+        "Robot code and scouting tools for FRC",
+        "PacketChess - encrypted chess over the network",
+        "Computer-vision bots and face tracking",
     ]
 
     learning = ["Cyber security", "Networking", "System design"]
 
     tech = {
-        "languages": ["Python", "C++", "JavaScript"],
+        "languages": ["Python", "Java", "C#", "TypeScript", "C++"],
         "tools":     ["Git", "Linux", "VS Code"],
     }
 ```
@@ -31,17 +32,14 @@ class Lahav:
 
 <p align="center">
 <a href="https://github.com/LahavPelts"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<!-- Add your links: replace the # with your URL -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<!-- When your LinkedIn is ready, uncomment this line and put your profile URL in place of YOUR-URL: -->
+<!-- <a href="https://www.linkedin.com/in/YOUR-URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
 </p>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react,nodejs,flask&perline=10" /><br>
+<img src="https://skillicons.dev/icons?i=python,java,cs,cpp,c,ts,js,html,css,react,nodejs,flask&perline=12" /><br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,mysql,sqlite,opencv,pycharm,bash&perline=10" />
 </p>
 
@@ -54,24 +52,19 @@ class Lahav:
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
+## 🤖 FRC: General Angels #2230
+
+- **Head of the software team** for the 2026–27 season: sub-team structure, pre-season training, driver tryouts and scoring rubrics.
+- **Strategy sub-team** in 2025–26; three seasons on the team.
+- Robot code in **Java** with WPILib and AdvantageKit, and team tools like a **scouting web app** and **SORTEX**, an automated screw-sorting machine (Python + Arduino + camera).
+
 ## 🚀 Featured Projects
 
-<p align="center">
-<a href="https://github.com/LahavPelts/facetraking"><img src="https://img.shields.io/badge/👁️_facetraking-Python-ff4fa3?style=for-the-badge&labelColor=2b1250" /></a>
-<a href="https://github.com/LahavPelts/PacketChess"><img src="https://img.shields.io/badge/♟️_PacketChess-Cyber-6ee7f9?style=for-the-badge&labelColor=2b1250" /></a>
-<a href="https://github.com/LahavPelts/hayday-farm-bot"><img src="https://img.shields.io/badge/🌾_hayday--farm--bot-Automation-ffb86b?style=for-the-badge&labelColor=2b1250" /></a>
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LahavPelts&theme=radical" width="100%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LahavPelts&theme=radical" width="49%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LahavPelts&theme=radical&utcOffset=2" width="49%" />
-</p>
+| Project | What it is | Tech |
+|---|---|---|
+| [**PacketChess**](https://github.com/LahavPelts/PacketChess) | Online two-player chess: multithreaded server, custom protocol, encrypted messages, accounts and replays | Python, sockets, threading, Pygame |
+| [**General Scouter**](https://github.com/LahavPelts/ScoutingTest26) | FRC scouting app: config-driven match forms, offline storage, team dashboards with charts and Statbotics EPA data | React, TypeScript, MUI, Recharts |
+| [**digitalCloset**](https://github.com/LahavPelts/digitalCloset) | Installable phone web app for your whole wardrobe: photos, filters, wear tracking, offline mode, backup | JavaScript, IndexedDB, PWA |
+| [**hayday_bot**](https://github.com/LahavPelts/hayday_bot) | Bot that plays a mobile game by "seeing" the screen and tapping like a person | Python, OpenCV, ADB |
+| [**facetraking**](https://github.com/LahavPelts/facetraking) | Real-time face, hand and expression tracking from a webcam | Python, MediaPipe, OpenCV |
+| [**PyShell**](https://github.com/LahavPelts/PyShell) | A Windows command shell written from scratch, with pipes and redirection | Python |
