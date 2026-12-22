@@ -1,77 +1,35 @@
-<img src="banner.svg?v=2" width="100%" alt="Lahav Pelts" />
+<img src="assets/banner.svg" width="100%" alt="Lahav Pelts, head of software at FRC 2230 General Angels" />
 
-## 🎯 About Me
+I write robot code, computer vision and networked apps, mostly in Python and Java. I study computer science and physics, and I'm currently learning cyber security, networking and system design.
 
-```python
-class Lahav:
-    name     = "Lahav Pelts"
-    role     = "Developer & tinkerer"
-
-    building = [
-        "Face tracking with computer vision",
-        "PacketChess - chess over the network",
-        "Game automation bots",
-    ]
-
-    learning = ["Cyber security", "Networking", "System design"]
-
-    tech = {
-        "languages": ["Python", "C++", "JavaScript"],
-        "tools":     ["Git", "Linux", "VS Code"],
-    }
-```
+## Projects
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=LahavPelts&theme=radical&hide_border=true&background=1A1037" />
+<a href="https://github.com/LahavPelts/PacketChess"><img src="assets/card-packetchess.svg" width="410" alt="PacketChess: two-player online chess with a threaded server, custom encrypted protocol and replays. Python, sockets, Pygame." /></a>
+<a href="https://github.com/LahavPelts/ScoutingTest26"><img src="assets/card-scouter.svg" width="410" alt="General Scouter: FRC scouting app with match forms, offline storage and team dashboards with EPA data. React, TypeScript, Recharts." /></a>
+<a href="https://github.com/LahavPelts/digitalCloset"><img src="assets/card-digitalcloset.svg" width="410" alt="digitalCloset: your wardrobe as a phone app, with photos, filters and wear tracking, working offline. JavaScript, IndexedDB, PWA." /></a>
+<a href="https://github.com/LahavPelts/hayday_bot"><img src="assets/card-haydaybot.svg" width="410" alt="hayday_bot: plays a mobile game by looking at the screen and tapping what it finds. Python, OpenCV, ADB." /></a>
+<a href="https://github.com/LahavPelts/facetraking"><img src="assets/card-facetraking.svg" width="410" alt="facetraking: real-time face, hand and expression tracking from a webcam. Python, MediaPipe, OpenCV." /></a>
+<a href="https://github.com/LahavPelts/PyShell"><img src="assets/card-pyshell.svg" width="410" alt="PyShell: a Windows command shell written from scratch, with pipes and redirection. Python." /></a>
 </p>
 
-<p align="center"><i>"First, solve the problem. Then, write the code."</i> — John Johnson</p>
+## FRC 2230, General Angels
 
-## 📫 Connect With Me
+- **Head of the software team** for the 2026–27 season: sub-team structure, pre-season training, driver tryouts and scoring rubrics.
+- **Strategy sub-team** in 2025–26; three seasons on the team.
+- Robot code in **Java** with WPILib and AdvantageKit, and team tools like a **scouting web app** and **SORTEX**, an automated screw-sorting machine (Python, Arduino and a camera).
 
-<p align="center">
-<a href="https://github.com/LahavPelts"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<!-- Add your links: replace the # with your URL -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-## 🛠️ Tech Stack
+## Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react,nodejs,flask&perline=10" /><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,mysql,sqlite,opencv,pycharm,bash&perline=10" />
+<img src="assets/stack-languages.svg" width="270" alt="Languages: Python, Java, C#, TypeScript, JavaScript, C, C++, HTML, CSS" />
+<img src="assets/stack-libraries.svg" width="270" alt="Libraries: OpenCV, NumPy, Scapy, React, Node.js, Flask, Pygame, Selenium" />
+<img src="assets/stack-tools.svg" width="270" alt="Tools: Git, Linux, Docker, Bash, MySQL, SQLite, Wireshark, VS Code, PyCharm" />
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scapy-FF6F00?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Pygame-FFD43B?style=for-the-badge&logo=python&logoColor=black" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://streak-stats.demolab.com?user=LahavPelts&hide_border=true&border_radius=12&background=222E20&stroke=4E4A3E&ring=B55E28&fire=B55E28&currStreakNum=FBEBD6&sideNums=FBEBD6&currStreakLabel=D3A16E&sideLabels=D3A16E&dates=D3A16E" alt="GitHub contribution streak" />
 </p>
 
-## 🚀 Featured Projects
-
-<p align="center">
-<a href="https://github.com/LahavPelts/facetraking"><img src="https://img.shields.io/badge/👁️_facetraking-Python-ff4fa3?style=for-the-badge&labelColor=2b1250" /></a>
-<a href="https://github.com/LahavPelts/PacketChess"><img src="https://img.shields.io/badge/♟️_PacketChess-Cyber-6ee7f9?style=for-the-badge&labelColor=2b1250" /></a>
-<a href="https://github.com/LahavPelts/hayday-farm-bot"><img src="https://img.shields.io/badge/🌾_hayday--farm--bot-Automation-ffb86b?style=for-the-badge&labelColor=2b1250" /></a>
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LahavPelts&theme=radical" width="100%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LahavPelts&theme=radical" width="49%" />
-</p>
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LahavPelts&theme=radical" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LahavPelts&theme=radical&utcOffset=2" width="49%" />
-</p>
+<!-- When your LinkedIn is ready, uncomment this line and put your profile URL in place of YOUR-URL: -->
+<!-- [LinkedIn](https://www.linkedin.com/in/YOUR-URL) -->
