@@ -1,23 +1,33 @@
-<img src="assets/banner.svg" width="100%" alt="Lahav Pelts, head of software at FRC 2230 General Angels" />
+<a href="https://lahavpelts.github.io"><img src="assets/banner.svg" width="100%" alt="Lahav Pelts, head of software at FRC 2230 General Angels" /></a>
 
-I write robot code, computer vision and networked apps, mostly in Python and Java. I study computer science and physics, and I'm currently learning cyber security, networking and system design.
+I write robot code, computer vision and networked apps, mostly in Python and Java. I lead the software team at FRC 2230 General Angels.
+
+I study computer science and physics, and I'm learning cyber security, networking and system design.
+
+**See the projects in action on my site: [lahavpelts.github.io](https://lahavpelts.github.io)**
 
 ## Projects
 
 <p align="center">
-<a href="https://github.com/LahavPelts/PacketChess"><img src="assets/card-packetchess.svg" width="410" alt="PacketChess: two-player online chess with a threaded server, custom encrypted protocol and replays. Python, sockets, Pygame." /></a>
-<a href="https://github.com/LahavPelts/ScoutingTest26"><img src="assets/card-scouter.svg" width="410" alt="General Scouter: FRC scouting app with match forms, offline storage and team dashboards with EPA data. React, TypeScript, Recharts." /></a>
-<a href="https://github.com/LahavPelts/digitalCloset"><img src="assets/card-digitalcloset.svg" width="410" alt="digitalCloset: your wardrobe as a phone app, with photos, filters and wear tracking, working offline. JavaScript, IndexedDB, PWA." /></a>
-<a href="https://github.com/LahavPelts/hayday_bot"><img src="assets/card-haydaybot.svg" width="410" alt="hayday_bot: plays a mobile game by looking at the screen and tapping what it finds. Python, OpenCV, ADB." /></a>
-<a href="https://github.com/LahavPelts/facetraking"><img src="assets/card-facetraking.svg" width="410" alt="facetraking: real-time face, hand and expression tracking from a webcam. Python, MediaPipe, OpenCV." /></a>
-<a href="https://github.com/LahavPelts/PyShell"><img src="assets/card-pyshell.svg" width="410" alt="PyShell: a Windows command shell written from scratch, with pipes and redirection. Python." /></a>
+<a href="https://github.com/LahavPelts/PacketChess"><img src="assets/card-packetchess.svg" width="410" alt="PacketChess: two-player chess over the network, with a server that checks every move itself. Python, sockets, threading, Pygame." /></a>
+<a href="https://github.com/LahavPelts/ScoutingTest26"><img src="assets/card-scouter.svg" width="410" alt="General Scouter: records what every robot does in a match, then ranks and compares the teams. React, TypeScript, Material UI, Recharts." /></a>
+<a href="https://github.com/LahavPelts/hayday_bot"><img src="assets/card-haydaybot.svg" width="410" alt="hayday_bot: plays a farming game by looking at the screen, and taps the way a person would. Python, OpenCV, ADB." /></a>
+<a href="https://github.com/LahavPelts/asciibloom"><img src="assets/card-asciibloom.svg" width="410" alt="asciibloom: a bouquet that moves in the wind, drawn entirely from text characters in 3D. JavaScript, WebGL 2." /></a>
+<a href="https://github.com/LahavPelts/glyphcam"><img src="assets/card-glyphcam.svg" width="410" alt="Glyphcam: turns your camera into live text art. The video never leaves your device. JavaScript, canvas." /></a>
+<a href="https://github.com/LahavPelts/digitalCloset"><img src="assets/card-digitalcloset.svg" width="410" alt="digitalCloset: my wardrobe as a phone app that works offline. Everything stays on the phone. JavaScript, IndexedDB, service worker." /></a>
+<a href="https://github.com/LahavPelts/facetraking"><img src="assets/card-facetraking.svg" width="410" alt="facetraking: a robot head that follows your face, turned by two servos. Python, MediaPipe, OpenCV, Arduino." /></a>
+<a href="https://github.com/LahavPelts/PyShell"><img src="assets/card-pyshell.svg" width="410" alt="PyShell: a Windows command shell from scratch. Commands in a pipe run in parallel. Python, subprocess." /></a>
 </p>
 
 ## FRC 2230, General Angels
 
-- **Head of the software team** for the 2026–27 season: sub-team structure, pre-season training, driver tryouts and scoring rubrics.
-- **Strategy sub-team** in 2025–26; three seasons on the team.
-- Robot code in **Java** with WPILib and AdvantageKit, and team tools like a **scouting web app** and **SORTEX**, an automated screw-sorting machine (Python, Arduino and a camera).
+I've been on the team for three seasons. We build a full-size robot every year for the FIRST Robotics Competition.
+
+- **2026–27:** Head of the software team. I set up the sub-teams, plan pre-season training, and run driver tryouts with a scoring rubric everyone can see.
+- **2025–26:** Strategy sub-team: scouting, match data and game plans.
+- **Tools:** Robot code in Java with WPILib and AdvantageKit. I also oversee SORTEX, a machine the team is building that sorts screws by size with a camera, Python and an Arduino.
+
+Outside robotics, I won a gold medal at an international debate competition in Prague in 2026, representing Israel.
 
 ## Stack
 

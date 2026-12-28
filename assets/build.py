@@ -24,18 +24,22 @@ CREAM, STEM, RUST = "#FBEBD6", "#A99F8A", "#8A431A"
 
 # file, title, description lines, tech, background, title color, text color, icon
 CARDS = [
-    ("packetchess", "PacketChess", ["Two-player online chess: threaded server,", "custom encrypted protocol, replays"],
-     "Python, sockets, Pygame", GREEN, SAND, CREAM, "pawn"),
-    ("scouter", "General Scouter", ["FRC scouting app: match forms, offline", "storage, team dashboards with EPA data"],
-     "React, TypeScript, Recharts", SAND, BROWN, BROWN, "bars"),
-    ("digitalcloset", "digitalCloset", ["Your wardrobe as a phone app: photos,", "filters, wear tracking, works offline"],
-     "JavaScript, IndexedDB, PWA", BROWN, SAND, CREAM, "hanger"),
-    ("haydaybot", "hayday_bot", ["Plays a mobile game by looking at the", "screen and tapping what it finds"],
+    ("packetchess", "PacketChess", ["Two-player chess over the network. The", "server checks every move itself"],
+     "Python, sockets, threading, Pygame", GREEN, SAND, CREAM, "pawn"),
+    ("scouter", "General Scouter", ["Records what every robot does in a match,", "then ranks and compares the teams"],
+     "React, TypeScript, Material UI, Recharts", SAND, BROWN, BROWN, "bars"),
+    ("haydaybot", "hayday_bot", ["Plays a farming game by looking at the", "screen, and taps the way a person would"],
      "Python, OpenCV, ADB", STONE, SAND, CREAM, "target"),
-    ("facetraking", "facetraking", ["Real-time face, hand and expression", "tracking from a webcam"],
-     "Python, MediaPipe, OpenCV", SAND, BROWN, BROWN, "face"),
-    ("pyshell", "PyShell", ["A Windows command shell written from", "scratch, with pipes and redirection"],
-     "Python, subprocess", GREEN, SAND, CREAM, "prompt"),
+    ("asciibloom", "asciibloom", ["A bouquet that moves in the wind, drawn", "entirely from text characters in 3D"],
+     "JavaScript, WebGL 2", BROWN, SAND, CREAM, "flower"),
+    ("glyphcam", "Glyphcam", ["Turns your camera into live text art. The", "video never leaves your device"],
+     "JavaScript, canvas", SAND, BROWN, BROWN, "camera"),
+    ("digitalcloset", "digitalCloset", ["My wardrobe as a phone app that works", "offline. Everything stays on the phone"],
+     "JavaScript, IndexedDB, service worker", GREEN, SAND, CREAM, "hanger"),
+    ("facetraking", "facetraking", ["A robot head that follows your face, turned", "by two servos"],
+     "Python, MediaPipe, OpenCV, Arduino", BROWN, SAND, CREAM, "face"),
+    ("pyshell", "PyShell", ["A Windows command shell from scratch.", "Commands in a pipe run in parallel"],
+     "Python, subprocess", STONE, SAND, CREAM, "prompt"),
 ]
 
 STACK = [
@@ -151,6 +155,8 @@ ICONS = {  # 48 x 48 line icons
     "target": "M4 15V5h10M34 5h10v10M44 33v10H34M14 43H4V33M24 15a9 9 0 1 1 0 18a9 9 0 1 1 0-18M24 23v2",
     "face": "M24 4L8 14v18l16 13l16-13V14ZM8 14l16 7l16-7M24 21v13M8 32l16 2l16-2M24 34v11M24 4v17",
     "prompt": "M6 10l14 14L6 38M25 39h18",
+    "flower": "M24 13a4 4 0 1 1 0 8a4 4 0 1 1 0-8M20 15C10 14 14 2 24 13C34 2 38 14 28 15C40 20 30 30 24 21C18 30 8 20 20 15M24 24V45M24 38q-2-7-10-7q1 8 10 7M24 42q2-6 9-6q-1 7-9 6",
+    "camera": "M8 14h7l4-6h10l4 6h7q4 0 4 4v18q0 4-4 4H8q-4 0-4-4V18q0-4 4-4M16 34l8-16l8 16M19 29h10",
 }
 
 
